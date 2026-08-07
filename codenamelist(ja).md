@@ -2,6 +2,8 @@
 
 # _チャプター7_ - Hera_Map
 
+OrangeRemote = チャプター7シーズン3
+
 TeaCake = チャプター7シーズン2
 
 GoliathBurst = チャプター7シーズン1
