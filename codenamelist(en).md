@@ -1,5 +1,7 @@
 # _Chapter 7_ - Hera_Map
 
+OrangeRemote = Chapter7_Season3
+
 TeaCake = Chapter7_Season2
 
 GoliathBurst = Chapter7_Season1
