@@ -2,6 +2,8 @@
 
 # _チャプター7_ - Hera_Map
 
+Distorted = チャプター7シーズン4
+
 OrangeRemote = チャプター7シーズン3
 
 TeaCake = チャプター7シーズン2
