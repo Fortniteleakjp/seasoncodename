@@ -1,5 +1,7 @@
 # _Chapter 7_ - Hera_Map
 
+Distorted = Chapter7_Season4
+
 OrangeRemote = Chapter7_Season3
 
 TeaCake = Chapter7_Season2
