@@ -2,6 +2,8 @@
 
 # _チャプター7_ - Hera_Map
 
+Delilah = チャプター7ミニシーズン1
+
 Distorted = チャプター7シーズン4
 
 OrangeRemote = チャプター7シーズン3
